@@ -1,183 +1,164 @@
-## `>_ whoami`
+<p align="center">
+  <img src="./assets/header.svg" alt="Mustapha Adegbite — Frontend Engineer" width="100%" />
+</p>
 
-```bash
-$ whoami
-Mustapha Adegbite → Software Engineer
-```
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=I+build+fast%2C+animated%2C+production-ready+web+apps;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+%E2%80%A2+Three.js;Shipped+NaviLag+%E2%80%94+used+by+25k%2B+UNILAG+students;Currently+leveling+up%3A+system+design+%26+SQL" alt="Typing intro" />
+  </a>
+</p>
 
-> I transform ideas into **production-grade applications** that users actually want to use.
-> Code that scales, interfaces that flow, systems that last.
+<p align="center">
+  <a href="https://mustaphadev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:adegbitemustapha247@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/mustapha_the_website_developer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+</p>
 
----
-
-## `$ whoami --extended`
-
-```bash
-$ cat about.txt
-
-$ cat about.txt
-
-I engineer end-to-end distributed systems and high-concurrency web engines. 
-Polished interfaces mean nothing without bulletproof schema design, low-latency APIs, 
-and resilient state management underneath. Every system I deploy is built for 
-production performance: scalable architecture, fail-safe infrastructure, and clean, 
-maintainable codebases engineered to endure.
-
-Recent work includes NaviLag (high-scale campus ecosystem serving 25k+ active users), 
-Inkly (low-latency real-time multiplayer engine), and Hernest AI (distributed 
-maternal health service running multi-model pipelines). Currently architecting PHI, 
-a full-stack financial transaction and ledger system for my university's physics department.
-
-I own the complete lifecycle — from PostgreSQL database normalization and API throughput 
-to edge routing and deployment pipelines that never fail under stress.
-```
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=Profile%20views&color=7c5cff&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Open%20to-Frontend%20roles-22d3ee?style=flat-square" alt="Open to frontend roles" />
+</p>
 
 ---
 
-## `$ ls -la projects/`
+## 👋 About me
 
-### ⭐ **Featured Projects**
+I'm **Mustapha**, a frontend engineer from Lagos who also studies Physics at the University of Lagos.
+I build interfaces people enjoy using: fast, accessible, and often in 3D with scroll animation.
+More and more, I also own the full product, from **PostgreSQL schemas and APIs** to **deployment pipelines**.
 
-#### [`NaviLag`](https://navilag.vercel.app) — Campus Navigation & Resources
-- **What:** Platform for 25k+ UNILAG students with past papers, timetables, route tracking
-- **Stack:** Next.js · TypeScript · Supabase · Framer Motion · Tailwind v4
-- **Features:** Faculty/course browsing, Google OAuth, GPS routing, ICS calendar sync, 5k+ downloads
-- **Impact:** Replaced fragmented paper/group chat systems; now used campus-wide
-
-#### [`Inkly`](https://inklyma.vercel.app) — Real-Time Collaborative Whiteboard
-- **What:** Figma-like multiplayer canvas for instant collaboration
-- **Stack:** React 18 · TypeScript · Zupabase Realtime · Canvas API · Zustand
-- **Features:** Private by default, invite-by-email, real-time multi-user sync, persistent state
-- **Status:** Production-ready; expanding shape tools & export formats
-
-#### [`PHI`](https://github.com/Genius-mu/phi) — Physics Payment Hub Interface
-- **What:** Department-wide system for assignment submissions, payment tracking, ledgers
-- **Stack:** Next.js · TypeScript · Supabase · Tailwind v4
-- **Status:** Week 1 complete; WateryNav component, auth pages, orange theming
-
-#### [`Dropeet`](https://dropeet.app) — Opportunity & Grant Tracker
-- **What:** Aggregates African scholarships, grants, and opportunities in one feed
-- **Stack:** Next.js 16 · TypeScript · Supabase
-- **Collab:** Backend by my sister ([Sumayah](https://github.com/summydev)), Google OAuth flow
-- **Status:** MVP live; expanding sources
-
-#### [`Unshelved`](https://unshelved.vercel.app) — Research Rubric Scorer
-- **What:** Evaluates Nigerian final-year projects against physics research standards
-- **Stack:** Next.js · TypeScript · Tailwind v4 · Gemini API · Supabase
-- **Features:** Hallucination-verified scoring with quote extraction
-
-#### [`CodeFlow`](https://codeflow-amg.vercel.app) — GitHub Analytics Dashboard
-- **What:** Visualize your GitHub activity, contributions, and insights
-- **Stack:** Next.js · TypeScript · GraphQL (optimized API calls from ~129 to ~3)
-- **Features:** Interactive charts, contribution trends, performance metrics
-
-#### [`Saim`](https://saim.vercel.app) — AI Sales Agent SaaS
-- **What:** Embeddable AI chatbot for sales & customer support
-- **Stack:** Next.js · Supabase · Paystack · TypeScript
-- **Features:** Customizable personas, live training, analytics, Reveal animations
-
-#### [`AUREA`](https://aurea-ruddy.vercel.app) — Luxury Real Estate Portal
-- **What:** Premium property showcase with day/night toggle
-- **Stack:** Next.js · React 19 · R3F · GSAP · Lenis smooth scroll
-- **Features:** Cinematic animations, WebGL (desktop-only for performance)
-
----
-
-## `$ cat techstack.txt`
-
-```bash
-┌─ LANGUAGES
-│  └─ JavaScript · TypeScript · HTML5 · CSS3
-│
-├─ FRONTEND
-│  ├─ React 18 · Next.js 16 (App Router)
-│  ├─ Tailwind CSS v4 · Bootstrap
-│  ├─ Framer Motion · Three.js · R3F · GSAP
-│  └─ Zustand · Redux
-│
-├─ BACKEND & DATABASE
-│  ├─ Node.js · Express
-│  ├─ Supabase (PostgreSQL, Realtime, Auth, Storage)
-│  ├─ Prisma 6.x · better-auth
-│  └─ Google OAuth · Paystack
-│
-├─ DATA & VISUALIZATION
-│  └─ Chart.js · Recharts · Three.js (3D viz)
-│
-└─ DEVOPS & TOOLING
-   ├─ Git · GitHub · Vercel · Netlify · Render
-   ├─ Vite · ESLint · TypeScript Strict Mode
-   └─ Antigravity IDE · VS Code · Windows PowerShell
-
+```ts
+const mustapha = {
+  role: "Frontend Engineer → growing full-stack",
+  based: "Lagos, Nigeria 🇳🇬",
+  studying: "B.Sc. Physics @ UNILAG",
+  focus: ["Next.js", "TypeScript", "3D & motion on the web"],
+  learning: ["System design", "SQL / PostgreSQL", "Advanced TypeScript"],
+  values: ["Integrity", "Growth", "Simplicity", "Speed", "Ownership"],
+  openTo: "Frontend & full-stack roles, freelance builds, collaborations",
+};
 ```
 
 ---
 
-## `>$ fetch socials.json`
+## 🚀 Featured projects
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://navilag.vercel.app">NaviLag</a></h3>
+      <p>A campus navigation and resources platform for UNILAG freshers and students.</p>
+      <p>⭐ <b>25k+ active users</b></p>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖊️ <a href="https://inklyma.vercel.app">Inkly</a></h3>
+      <p>A real-time collaborative whiteboard. Draw together, live.</p>
+      <p>⚡ <b>Multiplayer sync under 100 ms</b></p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+      <img src="https://img.shields.io/badge/Realtime-7C5CFF?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://codeflow-amg.vercel.app">CodeFlow</a></h3>
+      <p>A GitHub analytics dashboard: insights on repos, commits and contributors.</p>
+      <p>📉 <b>GraphQL calls cut from ~129 to ~3</b></p>
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://saim.vercel.app">Saim</a></h3>
+      <p>An AI sales-agent SaaS that qualifies leads and handles conversations for you.</p>
+      <p>🧠 <b>Built solo, end to end</b></p>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+      <img src="https://img.shields.io/badge/AI-22D3EE?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📅 <a href="https://dropeet.app">Dropeet</a></h3>
+      <p>Paste an opportunity or grant link. Dropeet pulls out the details, syncs the deadline to your calendar and reminds you before it closes.</p>
+      <p>🤝 <b>Co-built (backend by Sumayah)</b></p>
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://aurea-ruddy.vercel.app">AUREA</a></h3>
+      <p>A luxury real-estate portal with cinematic, scroll-driven visuals.</p>
+      <p>✨ <b>3D + motion design</b></p>
+      <img src="https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs" />
+      <img src="https://img.shields.io/badge/R3F-7C5CFF?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
-[![X (Twitter)](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white&color=1f2937)](https://x.com/mustaphAdegbite)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23000000.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=1f2937)](https://linkedin.com/in/mustaphaadegbite)
-[![GitHub](https://img.shields.io/badge/GitHub-%23000000.svg?style=for-the-badge&logo=github&logoColor=white&color=1f2937)](https://github.com/Genius-mu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logoColor=white&color=1f2937)](https://mustaphadev.vercel.app)
-[![Instagram](https://img.shields.io/badge/Instagram-%23000000.svg?style=for-the-badge&logo=instagram&logoColor=white&color=1f2937)](https://instagram.com/mustapha_the_website_developer)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white&color=1f2937)](https://www.tiktok.com/@mustapha_adegbite)
+<details>
+  <summary><b>More builds →</b></summary>
+  <br/>
 
-</div>
+| Project | What it is | Link |
+|---|---|---|
+| 📚 **Unshelved** | Research rubric scorer | [unshelved.vercel.app](https://unshelved.vercel.app) |
+| ⚛️ **PHI** | Physics payment hub interface *(in progress)* | [repo](https://github.com/Genius-mu/phi) |
+
+</details>
 
 ---
 
-## `$ git log --stat`
+## 🛠️ Tech stack
 
-```
-📊 BY THE NUMBERS
-├─ Projects Shipped      → 15+
-├─ GitHub Stars          →50+
-├─ Production Deploys    → 40+
-├─ Open Source Tools     → 5+
-└─ Hackathons Won        → 🥇 1st Place (PESSA UNILAG)
-
-🎯 HIGHLIGHTS
-├─ Optimized GraphQL: ~129 → ~3 API calls (CodeFlow)
-├─ Campus Platform: 25k+ active users (NaviLag)
-└─ Multiplayer Sync: <100ms latency (Inkly)
-```
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,threejs,html,css&perline=8" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,supabase,graphql&perline=8" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,linux&perline=8" alt="Tools" />
+</p>
 
 ---
 
-## `$ grep "learning" career.txt`
+## 🏆 Highlights
 
-Currently deep into:
-- **Systems Design & SQL** — 4-week structured roadmap using real projects
-- **Advanced TypeScript** — Generics, type inference, utility types
+<p align="center">
 
----
+| 🚢 15+ | ⭐ 50+ | 🌐 40+ | 🧰 5+ | 🥇 1st |
+|:---:|:---:|:---:|:---:|:---:|
+| Projects shipped | GitHub stars | Production deploys | Open-source tools | PESSA UNILAG Hackathon |
 
-## `$ find . -name "*.values" --type f`
-
-```
-integrity     → Shipping production code, not playground demos
-growth        → Every project is a learning opportunity
-simplicity    → Complex problems, elegant solutions
-speed         → Move fast, break nothing, iterate faster
-ownership     → Full-stack thinking; not just frontend duty
-```
+</p>
 
 ---
 
-<div align="center">
+## 📈 GitHub activity
 
-### Let's build something great together.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Genius-mu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7c5cff&icon_color=22d3ee&text_color=c9d1d9&rank_icon=github&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Genius-mu&layout=compact&hide_border=true&bg_color=0d1117&title_color=7c5cff&text_color=c9d1d9&langs_count=6" alt="Top languages" />
+</p>
 
-**[Email](mailto:adegbitemustapha247@gmail.com) · [GitHub](https://github.com/Genius-mu) · [Portfolio](https://mustaphadev.vercel.app)**
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Genius-mu&hide_border=true&background=0d1117&ring=7c5cff&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Genius-mu&bg_color=0d1117&color=c9d1d9&line=7c5cff&point=22d3ee&area=true&area_color=7c5cff&hide_border=true" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 ---
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## 📫 Let's build something
 
-```
-// Always learning, always shipping.
-```
+I'm open to **frontend / full-stack roles**, freelance work and interesting collaborations.
+The fastest way to reach me is **[adegbitemustapha247@gmail.com](mailto:adegbitemustapha247@gmail.com)**. You can also see more of my work at **[mustaphadev.vercel.app](https://mustaphadev.vercel.app)**.
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cff,100:22d3ee&height=120&section=footer" width="100%" alt="footer" />

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Mustapha Adegbite — Frontend Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="1" stop-color="#151a2e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#7c5cff" stop-opacity=".45"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+    <style>
+      .name{font:800 64px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;letter-spacing:-1px;opacity:0;animation:up 1s .2s ease-out forwards}
+      .role{font:500 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#9aa4bf;opacity:0;animation:up 1s .6s ease-out forwards}
+      .tag{font:600 14px ui-monospace,'SFMono-Regular',Consolas,monospace;fill:#22d3ee;opacity:0;animation:up 1s 1s ease-out forwards}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .blobA{animation:drift 12s ease-in-out infinite alternate}
+      .blobB{animation:drift 14s ease-in-out infinite alternate-reverse}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes drift{from{transform:translate(0,0)}to{transform:translate(60px,-20px)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle class="blobA" cx="180" cy="80" r="220" fill="url(#glowA)"/>
+  <circle class="blobB" cx="1020" cy="240" r="240" fill="url(#glowB)"/>
+
+  <!-- Text -->
+  <g transform="translate(70 0)">
+    <text class="tag" x="0" y="92">&lt;whoami /&gt;<tspan class="cursor" fill="#7c5cff"> ▍</tspan></text>
+    <text class="name" x="0" y="160" fill="url(#txt)">Mustapha Adegbite</text>
+    <text class="role" x="0" y="205">Frontend Engineer · Next.js · React · TypeScript · Three.js</text>
+    <text class="role" x="0" y="238" style="font-size:17px;animation-delay:.9s">Physics @ UNILAG · Lagos, Nigeria</text>
+  </g>
+
+  <!-- Atom (a nod to physics) -->
+  <g transform="translate(985 150)" fill="none" stroke-width="1.5">
+    <ellipse rx="120" ry="42" stroke="#7c5cff" stroke-opacity=".55"/>
+    <ellipse rx="120" ry="42" stroke="#22d3ee" stroke-opacity=".5" transform="rotate(60)"/>
+    <ellipse rx="120" ry="42" stroke="#a78bfa" stroke-opacity=".5" transform="rotate(-60)"/>
+    <circle r="12" fill="#22d3ee">
+      <animate attributeName="r" values="11;14;11" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="26" fill="#22d3ee" fill-opacity=".12"/>
+    <circle r="6" fill="#7c5cff">
+      <animateMotion dur="3s" repeatCount="indefinite" path="M120 0A120 42 0 1 1 -120 0A120 42 0 1 1 120 0"/>
+    </circle>
+    <g transform="rotate(60)">
+      <circle r="6" fill="#22d3ee">
+        <animateMotion dur="4s" repeatCount="indefinite" path="M-120 0A120 42 0 1 1 120 0A120 42 0 1 1 -120 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(-60)">
+      <circle r="6" fill="#a78bfa">
+        <animateMotion dur="5s" repeatCount="indefinite" path="M120 0A120 42 0 1 0 -120 0A120 42 0 1 0 120 0"/>
+      </circle>
+    </g>
+  </g>
+</svg>
