@@ -72,7 +72,7 @@ const mustapha = {
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://saim.vercel.app">Saim</a></h3>
+      <h3>🤖 <a href="https://sales-agent-jet.vercel.app">Saim</a></h3>
       <p>An AI sales-agent SaaS that qualifies leads and handles conversations for you.</p>
       <p>🧠 <b>Built solo, end to end</b></p>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
