@@ -26,7 +26,7 @@
 
 ## 👋 About me
 
-I'm **Mustapha**, a frontend engineer from Lagos who also studies Physics at the University of Lagos.
+I'm **Mustapha**, a frontend engineer from Lagos who also studies Physics at the **University of Lagos**.
 I build interfaces people enjoy using: fast, accessible, and often in 3D with scroll animation.
 More and more, I also own the full product, from **PostgreSQL schemas and APIs** to **deployment pipelines**.
 
