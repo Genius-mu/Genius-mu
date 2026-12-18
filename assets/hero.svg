@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mustapha Adegbite, Frontend Engineer">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".09"/></pattern>
+  <radialGradient id="spot"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+    <stop offset="0" stop-color="#a3a3a3"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#a3a3a3"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1100 0;1100 0" keyTimes="0;.6;1" dur="6s" begin="3s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".035"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="340" rx="16"/></clipPath>
+  <style>
+    .draw{font:800 76px 'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-2px;fill:none;stroke:#fff;stroke-width:1.1;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.6s cubic-bezier(.6,0,.2,1) .3s forwards, out 1s 2.6s forwards}
+    .fill{font:800 76px 'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-2px;opacity:0;animation:in 1.2s 2.1s ease forwards}
+    .kicker{font:500 13px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fill:#8a8a8a;letter-spacing:3px;opacity:0;animation:in .8s .1s forwards}
+    .role{font:500 24px 'Segoe UI',Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#d4d4d4;opacity:0;animation:roll 12s infinite}
+    .meta{font:400 12px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fill:#6b6b6b;letter-spacing:1px;opacity:0;animation:in 1s 3.2s forwards}
+    .caret{fill:#fff;animation:blink 1s steps(1) infinite}
+    .globe{opacity:0;animation:in 1.6s .6s forwards}
+    .spot{animation:spot 14s ease-in-out infinite alternate}
+    .scan{animation:scan 7s linear infinite}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes out{to{stroke-opacity:0}}
+    @keyframes in{to{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes roll{0%{opacity:0;transform:translateY(14px)}3%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-14px)}100%{opacity:0}}
+    @keyframes spot{from{transform:translate(0,0)}to{transform:translate(760px,60px)}}
+    @keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(340px)}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="340" fill="#0a0a0a"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <circle class="spot" cx="160" cy="120" r="300" fill="url(#spot)"/>
+  <rect class="scan" width="1200" height="120" fill="url(#scan)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="339" rx="16" fill="none" stroke="#262626"/>
+
+<g transform="translate(72 0)">
+  <text class="kicker" x="0" y="96">HELLO, WORLD — I'M</text>
+  <text class="draw" x="-4" y="176">Mustapha Adegbite</text>
+  <text class="fill" x="-4" y="176" fill="url(#shine)">Mustapha Adegbite</text>
+  <g transform="translate(0 228)">
+    <text x="0" y="0" style="font:500 24px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fill:#6b6b6b">&gt;</text>
+    <g transform="translate(26 0)"><text class="role" x="0" y="0" style="animation-delay:2.8s">Frontend Engineer</text><text class="role" x="0" y="0" style="animation-delay:5.8s">Full-Stack Developer @ RMB</text><text class="role" x="0" y="0" style="animation-delay:8.8s">3D &amp; motion on the web</text><text class="role" x="0" y="0" style="animation-delay:11.8s">Physics undergrad @ UNILAG</text></g>
+  </g>
+  <text class="meta" x="0" y="290">LAGOS, NG  ·  6.5244° N, 3.3792° E  ·  BUILDING FOR THE WEB</text>
+</g>
+
+<g class="globe" transform="translate(985 170)">
+  <circle r="152" fill="none" stroke="#fff" stroke-opacity=".10" stroke-dasharray="2 8">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="118" fill="#0a0a0a" stroke="#fff" stroke-opacity=".5"/>
+  <ellipse cy="-102.2" rx="59.0" ry="10.6" fill="none" stroke="#fff" stroke-opacity="0.16"/><ellipse cy="-59.0" rx="102.2" ry="18.4" fill="none" stroke="#fff" stroke-opacity="0.16"/><ellipse cy="0.0" rx="118.0" ry="21.2" fill="none" stroke="#fff" stroke-opacity="0.35"/><ellipse cy="59.0" rx="102.2" ry="18.4" fill="none" stroke="#fff" stroke-opacity="0.16"/><ellipse cy="102.2" rx="59.0" ry="10.6" fill="none" stroke="#fff" stroke-opacity="0.16"/>
+  <ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-0.00s" repeatCount="indefinite"/></ellipse><ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-1.00s" repeatCount="indefinite"/></ellipse><ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-2.00s" repeatCount="indefinite"/></ellipse><ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-3.00s" repeatCount="indefinite"/></ellipse><ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-4.00s" repeatCount="indefinite"/></ellipse><ellipse rx="118" ry="118" fill="none" stroke="#fff" stroke-opacity=".28"><animate attributeName="rx" values="118;0;118" keyTimes="0;.5;1" calcMode="spline" keySplines="0.4 0 1 1;0 0 0.6 1" dur="6.0s" begin="-5.00s" repeatCount="indefinite"/></ellipse>
+  <g transform="rotate(-18)">
+    <ellipse rx="136" ry="38.1" fill="none" stroke="#fff" stroke-opacity=".22"/>
+    <circle r="4" fill="#fff">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M136 0A136 38.1 0 1 1 -136 0A136 38.1 0 1 1 136 0"/>
+    </circle>
+  </g>
+  <circle r="3" fill="#fff"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
