@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Mustapha Adegbite — Frontend Engineer" width="100%" />
-</p>
+<img src="./assets/hero.svg" alt="Mustapha Adegbite — Frontend Engineer. I design and build fast, cinematic web products, from pixel-perfect interfaces to the APIs behind them." width="100%" />
 
-<p align="center">
+<p>
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -11,12 +9,16 @@
   <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=ef4444&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
   <img src="./assets/terminal.svg" alt="$ whoami — Mustapha Adegbite, frontend engineer growing full-stack" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="CI pipeline: commit → lint → typecheck → test → build → deploy → live" width="100%" />
 </p>
 
 ## About
@@ -26,7 +28,6 @@ I build interfaces people enjoy using: fast, accessible, and often in 3D with sc
 More and more, I also own the full product, from **PostgreSQL schemas and APIs** to **deployment pipelines**.
 
 - **Now:** Full-Stack Developer at RMB
-- **Open source:** contributing to [system-design-mastery](https://github.com/mannietech15/system-design-mastery)
 - **Learning:** system design, SQL / PostgreSQL, advanced TypeScript
 - **Values:** integrity · growth · simplicity · speed · ownership
 
@@ -127,6 +128,13 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 | **PHI** | Physics payment hub interface *(in progress)* | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> | [repo](https://github.com/Genius-mu/phi) |
 
 </details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Open source
+
+- Contributor to [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery), [mannietech15/melody](https://github.com/mannietech15/melody) and [mannietech15/VingnetteLab](https://github.com/mannietech15/VingnetteLab), plus 13 other repositories
+- Member of the [Agenta-AI](https://github.com/Agenta-AI) and [openclaw](https://github.com/openclaw) organisations
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
