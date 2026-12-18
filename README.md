@@ -101,40 +101,13 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 
 ## Stack
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <h3>Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,threejs" alt="Frontend" />
-      <p><sub>Framer Motion · GSAP · React Three Fiber · Zustand · TanStack Query</sub></p>
-    </td>
-    <td align="center" width="50%">
-      <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" alt="Backend" />
-      <p><sub>REST &amp; GraphQL APIs · Gemini AI integrations</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>Data</h3>
-      <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase" alt="Data" />
-      <p><sub>Relational data, auth &amp; realtime</sub></p>
-    </td>
-    <td align="center" width="50%">
-      <h3>Tools &amp; DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=git,githubactions,vercel,vite,figma,linux" alt="Tools &amp; DevOps" />
-      <p><sub>CI/CD · Vercel deploys · design to code</sub></p>
-    </td>
-  </tr>
-</table>
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: Next.js, React, TypeScript, Tailwind CSS, Three.js, Node.js, Express, GraphQL, PostgreSQL, Prisma, Supabase, Git, GitHub Actions, Vercel, Vite, Figma, Linux" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## By the numbers
 
-| 15+ | 50+ | 40+ | 5+ | 1st |
-|:---:|:---:|:---:|:---:|:---:|
-| projects shipped | GitHub stars | production deploys | open-source tools | PESSA UNILAG hackathon |
+<img src="./assets/numbers.svg" width="100%" alt="15+ projects shipped · 50+ GitHub stars · 40+ production deploys · 5+ open-source tools · 1st place PESSA UNILAG hackathon" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
