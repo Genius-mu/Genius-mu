@@ -3,16 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:adegbitemustapha247@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/mustapha_the_website_developer"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:adegbitemustapha247@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/mustapha_the_website_developer"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=555555&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=ef4444&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -89,24 +89,24 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-111?style=flat-square&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-111?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-111?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Three.js-111?style=flat-square&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Three.js-0a0a0a?style=flat-square&logo=threedotjs&logoColor=white" />
   <br/>
-  <img src="https://img.shields.io/badge/Node.js-111?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-111?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-111?style=flat-square&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-111?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/GraphQL-111?style=flat-square&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-0a0a0a?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-0a0a0a?style=flat-square&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-0a0a0a?style=flat-square&logo=graphql&logoColor=white" />
   <br/>
-  <img src="https://img.shields.io/badge/Git-111?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-111?style=flat-square&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-111?style=flat-square&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-111?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-0a0a0a?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-0a0a0a?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=flat-square&logo=linux&logoColor=white" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -122,16 +122,16 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 ## Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Genius-mu&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&icon_color=bdbdbd&text_color=a3a3a3&ring_color=ffffff&rank_icon=github&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Genius-mu&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Genius-mu&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ef4444&icon_color=ef4444&text_color=a3a3a3&ring_color=ef4444&rank_icon=github&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Genius-mu&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ef4444&text_color=a3a3a3&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Genius-mu&hide_border=true&background=0a0a0a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a3a3a3&dates=6b6b6b&currStreakNum=ffffff&sideNums=ffffff&stroke=262626" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Genius-mu&hide_border=true&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&sideLabels=a3a3a3&dates=6b6b6b&currStreakNum=ffffff&sideNums=ffffff&stroke=262626" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Genius-mu&bg_color=0a0a0a&color=a3a3a3&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true" alt="Contribution graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Genius-mu&bg_color=0a0a0a&color=a3a3a3&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" alt="Contribution graph" />
 </p>
 
 <p align="center">
