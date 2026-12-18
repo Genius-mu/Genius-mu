@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake and streak
 
 on:
   schedule:
@@ -22,6 +22,16 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#111111&color_dots=#ebedf0,#fecaca,#f87171,#dc2626,#991b1b
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#161b22,#5c1a1a,#991b1b,#dc2626,#f87171
+
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          path: src
+
+      - name: Generate streak card
+        run: python3 src/.github/scripts/streak.py --user "${{ github.repository_owner }}" --out dist/streak.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v4
