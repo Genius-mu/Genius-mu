@@ -95,8 +95,7 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 
 ## Open source
 
-- Contributor to [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery), [mannietech15/melody](https://github.com/mannietech15/melody) and [mannietech15/VingnetteLab](https://github.com/mannietech15/VingnetteLab), plus 13 other repositories
-- Member of the [Agenta-AI](https://github.com/Agenta-AI) and [openclaw](https://github.com/openclaw) organisations
+- Contributor to [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery) and other open-source repositories
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
