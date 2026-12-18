@@ -27,7 +27,7 @@ I'm **Mustapha**, a frontend engineer from Lagos who also studies Physics at the
 I build interfaces people enjoy using: fast, accessible, and often in 3D with scroll animation.
 More and more, I also own the full product, from **PostgreSQL schemas and APIs** to **deployment pipelines**.
 
-- **Now:** Full-Stack Developer at RMB
+- **Experience:** Digital Products & Technology Innovation Intern at DWC International Resources
 - **Learning:** system design, SQL / PostgreSQL, advanced TypeScript
 - **Values:** integrity · growth · simplicity · speed · ownership
 
@@ -35,7 +35,7 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 
 ## Selected work
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://navilag.vercel.app">NaviLag</a></h3>
@@ -101,7 +101,7 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 
 ## Stack
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="50%">
       <h3>Frontend</h3>
