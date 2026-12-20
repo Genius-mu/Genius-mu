@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" alt="Mustapha Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
+<img src="./assets/hero.svg" alt="Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
 <p>
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="$ whoami — Mustapha Adegbite, full-stack engineer" width="100%" />
+  <img src="./assets/terminal.svg" alt="$ whoami — Adegbite, full-stack engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## About
 
-I'm **Mustapha**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
+I'm **Adegbite**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
 I build complete products end to end: interfaces people enjoy using (fast, accessible, often in 3D with scroll animation), the **PostgreSQL schemas and APIs** behind them, and the **pipelines** that ship them.
 
 - **Experience:** Digital Products & Technology Innovation Intern at DWC International Resources
