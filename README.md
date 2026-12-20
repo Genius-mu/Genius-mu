@@ -112,6 +112,14 @@ I build complete products end to end: interfaces people enjoy using (fast, acces
 
 ## Activity
 
+<h3 align="center">Most used languages</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/langs.svg" alt="Most used languages" width="85%" />
+</p>
+
+<br/>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/streak.svg" alt="Contribution streak" width="85%" />
 </p>
