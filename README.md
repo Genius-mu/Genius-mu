@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" alt="Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
+<img src="./assets/hero-blocks.svg" alt="Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
 <p>
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
