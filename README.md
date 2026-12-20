@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" alt="Mustapha Adegbite — Frontend Engineer. I design and build fast, cinematic web products, from pixel-perfect interfaces to the APIs behind them." width="100%" />
+<img src="./assets/hero.svg" alt="Mustapha Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
 <p>
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="$ whoami — Mustapha Adegbite, frontend engineer growing full-stack" width="100%" />
+  <img src="./assets/terminal.svg" alt="$ whoami — Mustapha Adegbite, full-stack engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -23,9 +23,8 @@
 
 ## About
 
-I'm **Mustapha**, a frontend engineer from Lagos who also studies Physics at the **University of Lagos**.
-I build interfaces people enjoy using: fast, accessible, and often in 3D with scroll animation.
-More and more, I also own the full product, from **PostgreSQL schemas and APIs** to **deployment pipelines**.
+I'm **Mustapha**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
+I build complete products end to end: interfaces people enjoy using (fast, accessible, often in 3D with scroll animation), the **PostgreSQL schemas and APIs** behind them, and the **pipelines** that ship them.
 
 - **Experience:** Digital Products & Technology Innovation Intern at DWC International Resources
 - **Learning:** system design, SQL / PostgreSQL, advanced TypeScript
@@ -129,7 +128,7 @@ More and more, I also own the full product, from **PostgreSQL schemas and APIs**
 
 ## Let's build something
 
-I'm open to **frontend and full-stack roles**, freelance work and interesting collaborations.
+I'm open to **full-stack roles**, freelance work and interesting collaborations.
 Reach me at **[adegbitemustapha247@gmail.com](mailto:adegbitemustapha247@gmail.com)**, or see more of my work at **[mustaph.vercel.app](https://mustaph.vercel.app)**.
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
