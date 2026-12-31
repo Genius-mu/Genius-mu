@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/intro.svg" alt="Adegbite: full-stack engineer, experience at DWC International Resources. Next.js, TypeScript, Node, PostgreSQL. Lagos, NG. Open to work." width="66%" />
+  <img src="./assets/intro.svg" alt="Adegbite: full-stack engineer, experience at DWC International Resources. Next.js, TypeScript, Node, PostgreSQL. Lagos, NG. Open to work." width="100%" />
 </p>
 
 <p align="center">
