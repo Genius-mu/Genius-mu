@@ -1,11 +1,10 @@
-<img src="./assets/hero-ghost.svg" alt="Adegbite Mustapha — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
+<img src="./assets/hero-blocks-zoom.svg" alt="Adegbite Mustapha — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
 <p align="center">
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:adegbitemustapha247@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/mustapha_the_website_developer"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
@@ -14,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="$ whoami — Adegbite Mustapha, full-stack engineer" width="100%" />
+  <img src="./assets/intro.svg" alt="Adegbite: full-stack engineer, experience at DWC International Resources. Next.js, TypeScript, Node, PostgreSQL. Lagos, NG. Open to work." width="100%" />
 </p>
 
 <p align="center">
