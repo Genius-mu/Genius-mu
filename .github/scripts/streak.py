@@ -9,7 +9,7 @@ No third-party dependencies.
 import argparse, datetime as dt, json, os, random, urllib.request
 from pathlib import Path
 
-RED = "#ef4444"
+RED = "#3b82f6"
 HERE = Path(__file__).resolve().parent
 
 

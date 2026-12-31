@@ -1,7 +1,7 @@
 <img src="./assets/hero-blocks-zoom.svg" alt="Adegbite Mustapha — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
 <p align="center">
-  <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:adegbitemustapha247@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=ef4444&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=3b82f6&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -22,12 +22,7 @@
 
 ## About
 
-I'm **Adegbite Mustapha**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
-I build complete products end to end: interfaces people enjoy using (fast, accessible, often in 3D with scroll animation), the **PostgreSQL schemas and APIs** behind them, and the **pipelines** that ship them.
-
-- **Experience:** Digital Products & Technology Innovation Intern at DWC International Resources
-- **Learning:** system design, SQL / PostgreSQL, advanced TypeScript
-- **Values:** integrity · growth · simplicity · speed · ownership
+Full-stack engineer from Lagos and Physics student at the **University of Lagos**. I build fast, cinematic web products, from the interface to the API behind it.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -103,21 +98,7 @@ I build complete products end to end: interfaces people enjoy using (fast, acces
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## By the numbers
-
-<img src="./assets/numbers.svg" width="100%" alt="15+ projects shipped · 50+ GitHub stars · 40+ production deploys · 5+ open-source tools · 1st place PESSA UNILAG hackathon" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 ## Activity
-
-<h3 align="center">Most used languages</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/langs.svg" alt="Most used languages" width="85%" />
-</p>
-
-<br/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Genius-mu/Genius-mu/output/streak.svg" alt="Contribution streak" width="85%" />
