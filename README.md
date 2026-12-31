@@ -32,51 +32,43 @@ Full-stack engineer from Lagos and Physics student at the **University of Lagos*
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://navilag.vercel.app">NaviLag</a></h3>
-      <p>Campus navigation and resources platform for UNILAG freshers and students.</p>
-      <code>25k+ active users</code>
+      <p>Campus navigation and resources for UNILAG freshers and students.</p>
+      <code>150+ users</code>
       <p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+      <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js" />
+      <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
+      <img src="https://skillicons.dev/icons?i=supabase" width="28" height="28" alt="Supabase" title="Supabase" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://dropeet.app">Dropeet</a></h3>
-      <p>Paste an opportunity or grant link. It pulls out the details, syncs the deadline to your calendar and reminds you before it closes. Co-built with Sumayah.</p>
+      <p>Paste an opportunity link and get the details, a calendar deadline and reminders.</p>
       <code>1st place · PESSA Innovation Challenge</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://codeflow-amg.vercel.app">CodeFlow</a></h3>
-      <p>A GitHub analytics dashboard with insights on repos, commits and contributors.</p>
+      <p>GitHub analytics dashboard for repos, commits and contributors.</p>
       <code>GraphQL calls cut from ~129 to ~3</code>
       <p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
-      <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white" alt="Recharts" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/GitHub_API-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub API" />
+      <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React" />
+      <img src="https://skillicons.dev/icons?i=vite" width="28" height="28" alt="Vite" title="Vite" />
+      <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
+      <img src="https://skillicons.dev/icons?i=graphql" width="28" height="28" alt="GraphQL" title="GraphQL" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://aurea-ruddy.vercel.app">AUREA</a></h3>
-      <p>A luxury real-estate portal with cinematic, scroll-driven 3D visuals.</p>
-      <code>Three.js · React Three Fiber</code>
+      <p>Luxury real-estate portal with cinematic, scroll-driven 3D visuals.</p>
+      <code>3D · scroll-driven</code>
       <p>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Three.js-049EF4?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-      <img src="https://img.shields.io/badge/React_Three_Fiber-1A1A1A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
-      <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend" />
+      <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js" />
+      <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=threejs" width="28" height="28" alt="Three.js" title="Three.js" />
+      <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
       </p>
     </td>
   </tr>
