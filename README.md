@@ -31,45 +31,39 @@ Full-stack engineer from Lagos and Physics student at the **University of Lagos*
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://navilag.vercel.app">NaviLag</a></h3>
-      <p>Campus navigation and resources for UNILAG freshers and students.</p>
-      <code>150+ users</code>
-      <p>
+      <a href="https://navilag.vercel.app"><b>NaviLag</b></a><br/>
+      Campus navigation and resources for UNILAG freshers and students.<br/>
+      <code>150+ users</code><br/>
       <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js" />
       <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
       <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
       <img src="https://skillicons.dev/icons?i=supabase" width="28" height="28" alt="Supabase" title="Supabase" />
-      </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://dropeet.app">Dropeet</a></h3>
-      <p>Paste an opportunity link and get the details, a calendar deadline and reminders.</p>
+      <a href="https://dropeet.app"><b>Dropeet</b></a><br/>
+      Paste an opportunity link and get the details, a calendar deadline and reminders.<br/>
       <code>1st place · PESSA Innovation Challenge</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://codeflow-amg.vercel.app">CodeFlow</a></h3>
-      <p>GitHub analytics dashboard for repos, commits and contributors.</p>
-      <code>GraphQL calls cut from ~129 to ~3</code>
-      <p>
+      <a href="https://codeflow-amg.vercel.app"><b>CodeFlow</b></a><br/>
+      GitHub analytics dashboard for repos, commits and contributors.<br/>
+      <code>GraphQL calls cut from ~129 to ~3</code><br/>
       <img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React" />
       <img src="https://skillicons.dev/icons?i=vite" width="28" height="28" alt="Vite" title="Vite" />
       <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
       <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
       <img src="https://skillicons.dev/icons?i=graphql" width="28" height="28" alt="GraphQL" title="GraphQL" />
-      </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://aurea-ruddy.vercel.app">AUREA</a></h3>
-      <p>Luxury real-estate portal with cinematic, scroll-driven 3D visuals.</p>
-      <code>3D · scroll-driven</code>
-      <p>
+      <a href="https://aurea-ruddy.vercel.app"><b>AUREA</b></a><br/>
+      Luxury real-estate portal with cinematic, scroll-driven 3D visuals.<br/>
+      <code>3D · scroll-driven</code><br/>
       <img src="https://skillicons.dev/icons?i=nextjs" width="28" height="28" alt="Next.js" title="Next.js" />
       <img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript" />
       <img src="https://skillicons.dev/icons?i=threejs" width="28" height="28" alt="Three.js" title="Three.js" />
       <img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
-      </p>
     </td>
   </tr>
 </table>
