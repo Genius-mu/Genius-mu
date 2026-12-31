@@ -1,6 +1,6 @@
-<img src="./assets/hero-ansi.svg" alt="Mustapha Adegbite — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
+<img src="./assets/hero-name-centered.svg" alt="Adegbite Mustapha — Full-Stack Engineer. Experience: Digital Products & Technology Innovation Intern at DWC International Resources." width="100%" />
 
-<p>
+<p align="center">
   <a href="https://mustaph.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ef4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/mustaphaadegbite"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/mustaphAdegbite"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -9,12 +9,12 @@
   <a href="https://www.tiktok.com/@mustapha_adegbite"><img src="https://img.shields.io/badge/TikTok-0a0a0a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
-<p>
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Genius-mu&label=PROFILE%20VIEWS&color=ef4444&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="$ whoami — Mustapha Adegbite, full-stack engineer" width="100%" />
+  <img src="./assets/terminal.svg" alt="$ whoami — Adegbite Mustapha, full-stack engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## About
 
-I'm **Mustapha Adegbite**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
+I'm **Adegbite Mustapha**, a full-stack engineer from Lagos who also studies Physics at the **University of Lagos**.
 I build complete products end to end: interfaces people enjoy using (fast, accessible, often in 3D with scroll animation), the **PostgreSQL schemas and APIs** behind them, and the **pipelines** that ship them.
 
 - **Experience:** Digital Products & Technology Innovation Intern at DWC International Resources
